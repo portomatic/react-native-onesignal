@@ -23,7 +23,7 @@ jobs:
   build-demo:
     # Release PRs already build the demo for iOS in e2e.yml.
     if: ${{ !startsWith(github.head_ref, 'rel/') }}
-    runs-on: macos-latest
+    runs-on: macarm-xcode-27
     steps:
       - name: Checkout
         uses: actions/checkout@v6
